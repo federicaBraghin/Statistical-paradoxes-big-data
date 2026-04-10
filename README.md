@@ -72,3 +72,12 @@ The analysis uses the `g2016.rda` (https://www.rdocumentation.org/packages/ddi/v
 
 - `_6_sample_size_loss.png`:  
 	Shows the percentage of the sample that remains informative after accounting for bias.
+## How to Run
+
+1. Install R (≥ 4.0)
+2. Install required packages:
+```r
+   install.packages("ggplot2")
+   install.packages("ddi")
+```
+3. Run `code.R` — the 6 plots are saved automatically in the working directory
