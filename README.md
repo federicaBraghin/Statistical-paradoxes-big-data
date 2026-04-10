@@ -1,5 +1,12 @@
 > Project for *Statistics for Data Science* — M.Sc. Data Science, A.Y. 2024/25
 
+# Statistical Paradises and Paradoxes in Big Data
+
+**Course:** Statistics for Data Science
+**University:** Università di Pisa — Master's in Data Science & Business Informatics
+**Academic Year:** 2024/25
+**Authors:** Federica Braghin, Chiara Capodagli, Francesco Secoli
+
 # Statistical Paradises and Paradoxes in Big Data (https://doi.org/10.1214/18-AOAS1161SF)
 
 This R script investigates the reliability of survey data in the context of the 2016 US election, focusing on the CCES survey (https://cces.gov.harvard.edu/). It compares survey estimates to official results, quantifying how selection bias and data defects can undermine the value of large datasets.
