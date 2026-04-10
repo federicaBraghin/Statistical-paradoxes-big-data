@@ -53,25 +53,10 @@ The analysis uses the `g2016.rda` (https://www.rdocumentation.org/packages/ddi/v
 - `ddc(mu, muhat, N, n)`:  
 	Calculates DDC for binary outcomes (e.g., vote share).
 
-## Plots Generated
+## Presentation
 
-- `_1_srs_vs_meng_theory.png`:  
-	Visualizes the difference between ideal random sampling, Meng's theoretical predictions, and actual survey data.
-
-- `_2_growth_pattern.png`:  
-	Shows how the absolute bias grows with population size, confirming the Law of Large Populations.
-
-- `_3_real_vs_survey_states.png`:  
-	Compares real Trump vote share to survey estimates for each state.
-
-- `_4_rho_distribution.png`:  
-	Displays the distribution of DDC (ρ) across states, highlighting variability in data quality.
-
-- `_5_sample_size_comparison_states.png`:  
-	Compares the actual sample size to the effective sample size for each state.
-
-- `_6_sample_size_loss.png`:  
-	Shows the percentage of the sample that remains informative after accounting for bias.
+A full walkthrough of the methodology and results, including all plots, 
+is available in [`slides.pdf`](slides.pdf).
 ## How to Run
 
 1. Install R (≥ 4.0)
